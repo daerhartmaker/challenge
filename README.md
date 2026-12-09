@@ -1,11 +1,11 @@
-# Task Challenge
+# Task Challenge 4.0
 
-1. ZIP entpacken. Alle Dateien direkt in das GitHub-Repository hochladen (nicht den übergeordneten Ordner).
-2. Settings > Pages > Deploy from a branch > main > / (root) > Save.
-3. Veröffentlichte HTTPS-Adresse in Safari auf dem iPhone öffnen. Teilen > Zum Home-Bildschirm > Als Web-App öffnen (falls angezeigt) > Hinzufügen.
-4. App online einmal öffnen, damit alle Offline-Dateien gespeichert werden. Danach Flugmodus testen.
-5. Unter Aufgaben die Kategorien und je acht Aufgaben sowie optional acht Ersatzaufgaben eintragen.
+10 Kategorien mit jeweils 8 Aufgaben; Kategorie 10 ist das goldfarbene große Finale. Hauptaufgaben werden innerhalb einer Kategorie ohne Wiederholung gezogen. Nummer 8 beendet die Kategorie nach Abschluss der Runde. Ersatzaufgaben werden aus allen ausgefüllten Ersatzfeldern mit Wiederholung gezogen. Nach Nummer 8 im Finale endet das Spiel.
 
-Die Ziehung erfolgt gleichverteilt unter den noch nicht gezogenen Aufgabennummern der aktuellen Kategorie. Eine gezogene Aufgabe bleibt bis zur Statusauswahl bestehen. Bei Nicht erledigt oder Schon gemacht wird eine Ersatzaufgabe gezogen. Nach Abschluss oder Überspringen der Ersatzaufgabe endet die Runde. Bei einer gezogenen 8 beginnt danach die nächste Kategorie. Nach Kategorie 9 endet das Spiel. Ein neues Spiel löscht den Verlauf, nicht die Aufgaben. Daten werden lokal gespeichert, nicht synchronisiert. Löschen der Websitedaten kann Datenverlust verursachen. Aufgaben freiwillig und sicher gestalten, ohne unbeteiligte Personen einzubeziehen.
+## Update
+Alle Dateien entpacken und in das bestehende GitHub-Repository im Hauptordner hochladen, vorhandene Dateien ersetzen und Commit changes wählen. Nach Veröffentlichung die App online öffnen, gegebenenfalls schließen und erneut öffnen. Die bisherige lokale Speicherung bleibt am gleichen Ursprung erhalten. Die zehnte Kategorie wird ergänzt; ein zuvor abgeschlossenes Spiel der Version 2 kann im Finale fortgesetzt werden. Sehr alte Spielstände ohne Wiederholungssperre werden wie bisher zurückgesetzt.
 
-Version 2: Jede Hauptaufgabennummer ist pro Kategorie nur einmal ziehbar. Ersatzaufgaben sind je Spiel nur einmal ziehbar; bei erschöpftem Vorrat kann ohne Ersatz fortgefahren werden. Beim Update von Version 1 bleiben die Aufgabentexte und das Design erhalten, der bisherige Spielstand wird einmalig zurückgesetzt. Aufgabe 8 ergänzen. Gleichlautende Texte in verschiedenen Feldern zählen als verschiedene Aufgaben.
+Aufgaben und Spielstände bleiben lokal. Aufgabenfelder sind leer in der ausgelieferten App. Erst online öffnen, dann Offline-Modus testen.
+
+## Neu in Version 4
+Würfelanimation (ca. 0,7 Sekunden, bei reduzierter Bewegung deaktiviert), Übersicht aller Kategorien und gezogenen Nummern, Abschlussstatistik mit Spieldauer einschließlich Pausen. Bei älteren Spielständen wird der Startzeitpunkt geschätzt. Aufgaben, Verlauf und Fortschritt der Version 3 bleiben erhalten.
